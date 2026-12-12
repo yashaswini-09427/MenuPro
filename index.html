@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>MenuPro – Restaurant Menu Management</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<!-- AUTH SCREEN: login / register (demo only, LocalStorage) -->
+<section id="auth" class="auth">
+  <div class="card authbox">
+    <h1>🍽️ MenuPro</h1>
+    <div class="tabs"><button class="on" data-t="login">Login</button><button data-t="reg">Register</button></div>
+    <form id="loginF">
+      <label>Email<input id="le" type="email" value="admin@menupro.com" required></label>
+      <label>Password<input id="lp" type="password" value="admin123" required></label>
+      <button class="btn">Log in</button>
+    </form>
+    <form id="regF" hidden>
+      <label>Full name<input id="rn" required></label>
+      <label>Email<input id="re" type="email" required></label>
+      <label>Password (min 6)<input id="rp" type="password" required></label>
+      <label>Role<select id="rr"><option>Admin</option><option>Manager</option><option>Staff</option></select></label>
+      <button class="btn">Create account</button>
+    </form>
+    <p class="err" id="aerr"></p>
+    <p class="note">⚠️ Demo authentication only. Passwords are stored in your browser's LocalStorage and are NOT secure. Not for production use.</p>
+  </div>
+</section>
+
+<div id="app" hidden>
+  <aside id="side">
+    <div class="brand">🍽️ MenuPro</div>
+    <nav>
+      <button data-v="dashboard">📊 Dashboard</button>
+      <button data-v="categories">🗂️ Categories</button>
+      <button data-v="items">🍕 Menu Items</button>
+      <button data-v="menu">📖 Digital Menu</button>
+      <button data-v="pricing">💰 Pricing</button>
+      <button data-v="inventory">📦 Inventory</button>
+      <button data-v="tags">🏷️ Dietary Tags</button>
+      <button data-v="versions">🕘 Version History</button>
+      <button data-v="analytics">📈 Analytics</button>
+      <button data-v="reports">🖨️ Reports</button>
+    </nav>
+  </aside>
+  <div class="main">
+    <header class="top">
+      <button id="burger" aria-label="Menu">☰</button>
+      <h2 id="title"></h2>
+      <span class="sp"></span>
+      <button id="theme" class="ico" aria-label="Dark mode">🌙</button>
+      <span id="who" class="chip"></span>
+      <button id="out" class="btn ghost">Logout</button>
+    </header>
+    <main id="view"></main>
+  </div>
+</div>
+<dialog id="dlg"><form id="frm"></form></dialog>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/4.4.1/chart.umd.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
+<script src="script.js"></script>
+</body>
+</html>

@@ -27,4 +27,4 @@ GitHub Repository: https://github.com/yashaswini-09427/MenuPro
 https://www.freeinternships.in/blog/
 
 ## Youtube link
-https://youtu.be/A0OJGHrzLPY
+https://youtu.be/Au7OT15tl7A
